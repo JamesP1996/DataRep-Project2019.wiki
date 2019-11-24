@@ -13,7 +13,7 @@ I created this project as part of my college program and choose the topic of gam
 ***
 
 ## [Technologies and Modules Used](https://github.com/JamesP1996/DataRep-Project2019/wiki/Modules-and-Technologies-Used-In-the-Project)
-
+## [User Usage](https://github.com/JamesP1996/DataRep-Project2019/wiki/User-Usage)
 
 ***
 
